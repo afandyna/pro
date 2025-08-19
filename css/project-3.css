@@ -23,25 +23,6 @@ main {
     max-width: 1440px ;
     margin: 0 auto;
 }
-/*.image {
-    display: flex;
-    width: 600px;
-    height: 600px;
-    max-width: 60%;
-    max-height: 60%;
-    background-color: aliceblue;
-    border-radius: 20px;
-    justify-content: center;
-    align-items: center;
-}*/
-/*.image i {
-
-    max-width: 60%;
-    max-height: 60%;
-    height: auto;
-    object-fit: contain;
-}*/
-
 /* Start Header */
 .Header .container {
     display: flex;
@@ -137,6 +118,10 @@ main {
     align-items: center;
     grid-gap: 5px 5px;
     padding: 0 20px;
+    height: 800px;
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+
 
 }
 .data .container .quiz {
@@ -198,4 +183,5 @@ main {
     color: var(--background-color);
     width: 92px;
     height: 27px;
+
 }
